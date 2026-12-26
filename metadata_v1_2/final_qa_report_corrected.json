@@ -1,0 +1,70 @@
+{
+    "experiment": "EXP04",
+    "dataset_version": "V1.2 corrected",
+    "created_at": "2026-12-19T01:34:10.071269",
+    "dataset": {
+        "total_images": 450,
+        "train": 360,
+        "validation": 45,
+        "test": 45,
+        "classes": [
+            "standing",
+            "sitting",
+            "moving"
+        ],
+        "retained_train_images": 349,
+        "new_train_images": 11,
+        "corrected_images": 5
+    },
+    "quality_checks": {
+        "dataset_structure": "PASS",
+        "class_balance": "PASS",
+        "image_readability": "PASS",
+        "metadata_integrity": "PASS",
+        "sha256_uniqueness": "PASS",
+        "historical_safety": "PASS",
+        "phash_screening": "PASS",
+        "resnet50_screening": "COMPLETE",
+        "manual_review": "PASS",
+        "validation_identity": "PASS",
+        "test_identity": "PASS",
+        "data_loader": "PASS",
+        "data_augmentation": "PASS"
+    },
+    "near_duplicate_screening": {
+        "total_pairs": 101025,
+        "cross_split_pairs": 34425,
+        "phash_threshold": 8,
+        "phash_suspicious_pairs": 0,
+        "resnet50_threshold": 0.85,
+        "resnet50_suspicious_pairs": 13,
+        "resolved_pairs": 13,
+        "unresolved_pairs": 0,
+        "new_image_suspicious_pairs": 0,
+        "corrected_image_suspicious_pairs": 0
+    },
+    "limitations": [
+        "Near-duplicate thresholds are heuristic.",
+        "Subject independence is not fully verified.",
+        "Source provenance and licensing are not fully verified.",
+        "Manual review decisions were inherited after SHA-256 verification.",
+        "Augmentation checks do not prove semantic label preservation for every possible transformation.",
+        "Validation has been used for experiment selection.",
+        "Absence of detected leakage does not guarantee absence of all leakage."
+    ],
+    "integrity": {
+        "baseline_unchanged": true,
+        "v1_1_unchanged": true,
+        "v1_2_unchanged_during_qa": true,
+        "validation_unchanged": true,
+        "test_unchanged": true,
+        "source_code_unchanged": true,
+        "checkpoints_unchanged": true,
+        "previous_reports_preserved": true
+    },
+    "data_loader_verification": "PASS",
+    "ready_for_training": true,
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS_WITH_LIMITATIONS"
+}

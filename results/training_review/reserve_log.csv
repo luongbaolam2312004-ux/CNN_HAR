@@ -1,0 +1,2 @@
+﻿timestamp,file_name,original_label,recommended_label,original_path,reserve_path,sha256,reason,decision
+2026-12-18T19:36:09.410725,000000013177.jpg,sitting,uncertain,C:\Users\Dell\Downloads\CNN_HAR-main\CNN_HAR-main\dataset_v1_1_workspace\new_candidates\sitting\000000013177.jpg,C:\Users\Dell\Downloads\CNN_HAR-main\CNN_HAR-main\dataset_v1_1_workspace\reserve\sitting\000000013177.jpg,f93626195530f46ed849091160f8cccce1a255ca886fd5945f5719adc12dc789,Squatting posture; sitting support unclear,EXCLUDE_FROM_V1_1

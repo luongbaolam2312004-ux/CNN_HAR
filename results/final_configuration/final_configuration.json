@@ -1,0 +1,184 @@
+{
+    "project": "HAR CNN PROJECT",
+    "created_at": "2026-12-19T02:03:18.294634",
+    "selection_status": "FINALIZED",
+    "selection_approved_by": "User - Data Engineer",
+    "selected_experiment": "EXP03",
+    "selected_method": "Data Augmentation",
+    "selection_basis": "Validation results only",
+    "primary_selection_metric": "Macro F1",
+    "supporting_selection_metrics": [
+        "accuracy",
+        "recall_moving",
+        "precision_sitting",
+        "moving_to_sitting"
+    ],
+    "selection_reason": [
+        "Highest observed validation macro F1.",
+        "Highest observed validation accuracy.",
+        "Improved moving recall over baseline.",
+        "Improved sitting precision over baseline.",
+        "Reduced moving-to-sitting errors.",
+        "Original CNN architecture preserved."
+    ],
+    "dataset": "dataset_v1_1",
+    "dataset_manifest": "metadata_v1_1/dataset_split_manifest.csv",
+    "dataset_manifest_sha256": "4af0b065c144cd139f24097c27bb080973e58fe1f03fb2af72023b8d0b6ef433",
+    "dataset_distribution": {
+        "train": {
+            "standing": 120,
+            "sitting": 120,
+            "moving": 120
+        },
+        "val": {
+            "standing": 15,
+            "sitting": 15,
+            "moving": 15
+        },
+        "test": {
+            "standing": 15,
+            "sitting": 15,
+            "moving": 15
+        }
+    },
+    "total_images": 450,
+    "training_images": 360,
+    "validation_images": 45,
+    "test_images": 45,
+    "class_mapping": {
+        "standing": 0,
+        "sitting": 1,
+        "moving": 2
+    },
+    "image_shape": [
+        224,
+        224,
+        3
+    ],
+    "pixel_range": [
+        0.0,
+        1.0
+    ],
+    "model_parameters": 26659,
+    "model_architecture": "Original Person 2 CNN",
+    "model_architecture_changed": false,
+    "epochs": 5,
+    "batch_size": 32,
+    "seed": 42,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "checkpoint_monitor": "val_loss",
+    "best_epoch": 5,
+    "training_augmentation": true,
+    "validation_augmentation": false,
+    "test_augmentation": false,
+    "augmentation_config": {
+        "horizontal_flip": true,
+        "rotation_factor": 0.025,
+        "translation_factor": 0.05,
+        "zoom_factor": 0.05,
+        "contrast_factor": 0.1,
+        "brightness_factor": 0.1,
+        "fill_mode": "constant",
+        "fill_value": 0.0,
+        "training_only": true
+    },
+    "augmentation_module": "src/data/augmentation.py",
+    "augmentation_module_sha256": "57f97ff3d64d47d83da08bb7bf7e73373dc8e7f332c86c8bed8b88fde5bf2936",
+    "person_cropping": false,
+    "transfer_learning": false,
+    "checkpoint": "checkpoints/har_cnn_exp03_best.keras",
+    "checkpoint_sha256": "1bbe29bc2962adbc1fd665b361ec5b8ac9e947f2fa810aa93079e32d30a4e558",
+    "source_file_hashes": {
+        "src/model.py": "de214ab1b32a85eb1bae55b9ca5c60c2b6437baafc43f88d59d6e1dc7cb92313",
+        "src/train.py": "ea76995fda6718df8104639df13e7495f1515c9e2aa7ea68a3828dc455d9b12a",
+        "src/evaluate.py": "761b7e906fc8a877902bd35c4ca341a2c797acd56db9a1bacc89fe75ad9b8439",
+        "src/data/data_loader.py": "52c9c79f5e576f8ce223b3b8c5d5627eeb1591fe45cf0cdf4ab52a6807efc025",
+        "src/data/augmentation.py": "57f97ff3d64d47d83da08bb7bf7e73373dc8e7f332c86c8bed8b88fde5bf2936"
+    },
+    "validation_metrics": {
+        "accuracy": 0.5777777777777777,
+        "macro_f1": 0.5802469135802469,
+        "recall_moving": 0.5333333333333333,
+        "precision_sitting": 0.6666666666666666,
+        "moving_to_sitting": 2,
+        "correct_predictions": 26,
+        "incorrect_predictions": 19,
+        "confusion_matrix": [
+            [
+                10,
+                2,
+                3
+            ],
+            [
+                6,
+                8,
+                1
+            ],
+            [
+                5,
+                2,
+                8
+            ]
+        ],
+        "per_class_metrics": {
+            "standing": {
+                "precision": 0.47619047619047616,
+                "recall": 0.6666666666666666,
+                "f1": 0.5555555555555556,
+                "support": 15,
+                "predicted_count": 21,
+                "true_positive": 10
+            },
+            "sitting": {
+                "precision": 0.6666666666666666,
+                "recall": 0.5333333333333333,
+                "f1": 0.5925925925925926,
+                "support": 15,
+                "predicted_count": 12,
+                "true_positive": 8
+            },
+            "moving": {
+                "precision": 0.6666666666666666,
+                "recall": 0.5333333333333333,
+                "f1": 0.5925925925925926,
+                "support": 15,
+                "predicted_count": 12,
+                "true_positive": 8
+            }
+        }
+    },
+    "baseline_improvements": {
+        "accuracy": 0.06666666666666665,
+        "macro_f1": 0.07650857113222709,
+        "recall_moving": 0.2,
+        "precision_sitting": 0.2121212121212121,
+        "moving_to_sitting": -4
+    },
+    "limitations": [
+        "Only one training run per configuration.",
+        "Validation contains only 45 images.",
+        "Validation was reused for experiment selection.",
+        "Some validation labels remain ambiguous.",
+        "Baseline checkpoint was recreated.",
+        "Earlier comparison matrices were transcribed from recorded results, not independently rerun.",
+        "Statistical significance is not established.",
+        "Independent subject identity is not fully verified."
+    ],
+    "original_person2_test_reference": {
+        "correct_predictions": 26,
+        "total_images": 45,
+        "accuracy": 0.5777777777777777,
+        "source": "Previously reported Person 2 result",
+        "independently_verified": false
+    },
+    "datasets_unchanged": true,
+    "source_code_unchanged": true,
+    "checkpoints_unchanged": true,
+    "previous_experiments_unchanged": true,
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "ready_for_final_test": true,
+    "final_status": "PASS",
+    "experiment_comparison_sha256": "a144052d9b22df49ae84849894cdc84b82324ac9a9707c2986da2fbdf689f42f"
+}

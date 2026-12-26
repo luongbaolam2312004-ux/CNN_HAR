@@ -1,0 +1,60 @@
+{
+    "experiment": "EXP04",
+    "dataset": "V1.2",
+    "new_images_checked": 11,
+    "original_baseline_images_checked": 450,
+    "historical_training_records": 360,
+    "historical_candidate_records": 461,
+    "quarantine_records": 1,
+    "reserve_records": 1,
+    "conflict_count": 5,
+    "conflicts": [
+        {
+            "replacement_id": "standing_01",
+            "label": "standing",
+            "file_name": "000000384808.jpg",
+            "reasons": [
+                "EXISTS_IN_ORIGINAL_BASELINE",
+                "PREVIOUSLY_EXCLUDED_TRAINING"
+            ]
+        },
+        {
+            "replacement_id": "standing_02",
+            "label": "standing",
+            "file_name": "000000089078.jpg",
+            "reasons": [
+                "EXISTS_IN_ORIGINAL_BASELINE",
+                "PREVIOUSLY_EXCLUDED_TRAINING"
+            ]
+        },
+        {
+            "replacement_id": "sitting_03",
+            "label": "sitting",
+            "file_name": "000000013177.jpg",
+            "reasons": [
+                "PREVIOUSLY_RESERVED"
+            ]
+        },
+        {
+            "replacement_id": "moving_01",
+            "label": "moving",
+            "file_name": "000000062692.jpg",
+            "reasons": [
+                "EXISTS_IN_ORIGINAL_BASELINE",
+                "PREVIOUSLY_EXCLUDED_TRAINING"
+            ]
+        },
+        {
+            "replacement_id": "moving_03",
+            "label": "moving",
+            "file_name": "000000065736.jpg",
+            "reasons": [
+                "EXISTS_IN_ORIGINAL_BASELINE",
+                "PREVIOUSLY_EXCLUDED_TRAINING"
+            ]
+        }
+    ],
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "MANUAL_REVIEW_REQUIRED"
+}

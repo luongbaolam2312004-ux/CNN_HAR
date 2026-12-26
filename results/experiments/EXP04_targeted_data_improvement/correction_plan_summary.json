@@ -1,0 +1,26 @@
+{
+    "experiment": "EXP04",
+    "dataset": "V1.2",
+    "planned_corrections": 5,
+    "retained_replacements": 6,
+    "total_replacements": 11,
+    "correction_distribution": {
+        "standing": 2,
+        "sitting": 1,
+        "moving": 2
+    },
+    "projected_dataset_images": 450,
+    "projected_train_images": 360,
+    "projected_validation_images": 45,
+    "projected_test_images": 45,
+    "historical_exclusion_verification": "PASS",
+    "projected_class_balance": "PASS",
+    "projected_hash_uniqueness": "PASS",
+    "dataset_unchanged": true,
+    "metadata_unchanged": true,
+    "source_code_unchanged": true,
+    "checkpoints_unchanged": true,
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS"
+}

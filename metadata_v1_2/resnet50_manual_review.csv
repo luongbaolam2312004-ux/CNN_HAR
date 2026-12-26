@@ -1,0 +1,14 @@
+﻿pair_id,image_a,split_a,label_a,origin_a,image_b,split_b,label_b,origin_b,cosine_similarity,cross_split,involves_new_image,review_decision,review_notes
+PAIR_001,test/standing/000000061747.jpg,test,standing,V1_1_RETAINED,train/moving/000000030504.jpg,train,moving,V1_1_RETAINED,0.9022468328475952,True,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_002,test/standing/000000061747.jpg,test,standing,V1_1_RETAINED,train/standing/000000216516.jpg,train,standing,V1_1_RETAINED,0.8893800377845764,True,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_003,test/standing/000000064462.jpg,test,standing,V1_1_RETAINED,train/standing/000000118921.jpg,train,standing,V1_1_RETAINED,0.8769094347953796,True,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_004,test/standing/000000080153.jpg,test,standing,V1_1_RETAINED,train/moving/000000544444.jpg,train,moving,V1_1_RETAINED,0.8754093647003174,True,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_005,test/moving/000000551215.jpg,test,moving,V1_1_RETAINED,train/moving/000000273760.jpg,train,moving,V1_1_RETAINED,0.867463231086731,True,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_006,test/moving/000000464144.jpg,test,moving,V1_1_RETAINED,train/standing/000000216516.jpg,train,standing,V1_1_RETAINED,0.861027181148529,True,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_007,test/standing/000000064462.jpg,test,standing,V1_1_RETAINED,train/standing/000000266409.jpg,train,standing,V1_1_RETAINED,0.8577605485916138,True,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_008,test/standing/000000064462.jpg,test,standing,V1_1_RETAINED,train/standing/000000343453.jpg,train,standing,V1_1_RETAINED,0.8548047542572021,True,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_009,test/moving/000000551215.jpg,test,moving,V1_1_RETAINED,train/moving/000000161861.jpg,train,moving,V1_1_RETAINED,0.8501259088516235,True,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_010,train/standing/000000118921.jpg,train,standing,V1_1_RETAINED,train/standing/000000266409.jpg,train,standing,V1_1_RETAINED,0.8664007186889648,False,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_011,train/moving/000000030504.jpg,train,moving,V1_1_RETAINED,train/standing/000000216516.jpg,train,standing,V1_1_RETAINED,0.8630247712135315,False,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_012,train/moving/000000051712.jpg,train,moving,V1_1_RETAINED,train/standing/000000556158.jpg,train,standing,V1_1_RETAINED,0.854153573513031,False,False,INDEPENDENT,No clear duplicate or shared capture evidence
+PAIR_013,train/standing/000000118921.jpg,train,standing,V1_1_RETAINED,train/standing/000000343453.jpg,train,standing,V1_1_RETAINED,0.8518005013465881,False,False,INDEPENDENT,No clear duplicate or shared capture evidence

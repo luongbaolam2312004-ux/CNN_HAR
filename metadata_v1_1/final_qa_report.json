@@ -1,0 +1,42 @@
+{
+    "dataset_version": "V1.1",
+    "verified_at": "2026-12-18T19:38:31.554601",
+    "status": "PASS_WITH_LIMITATIONS",
+    "total_images": 450,
+    "train_images": 360,
+    "validation_images": 45,
+    "test_images": 45,
+    "unique_sha256_hashes": 450,
+    "exact_duplicates": 0,
+    "readable_images": 450,
+    "preprocessing_passed": 450,
+    "image_shape": [
+        224,
+        224,
+        3
+    ],
+    "dtype": "float32",
+    "pixel_min": 0.0,
+    "pixel_max": 1.0,
+    "manifest_verified": true,
+    "validation_identical_to_baseline": true,
+    "test_identical_to_baseline": true,
+    "excluded_images_absent": true,
+    "phash_suspicious_pairs": 0,
+    "resnet_pairs_manually_accepted": 10,
+    "suspected_leakage_pairs_removed": 1,
+    "baseline_retained": 245,
+    "new_candidates": 115,
+    "polar_candidates": 57,
+    "baseline_unchanged": true,
+    "dataset_unchanged": true,
+    "har_test_evaluation_performed": false,
+    "limitations": [
+        "Baseline source provenance not fully verified",
+        "Potential source and background bias",
+        "Subject independence not fully verified",
+        "Image licensing not fully verified",
+        "Near-duplicate screening cannot guarantee zero leakage",
+        "Validation and test labels retained from baseline"
+    ]
+}

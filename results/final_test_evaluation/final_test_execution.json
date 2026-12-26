@@ -1,0 +1,59 @@
+{
+    "project": "HAR CNN PROJECT",
+    "created_at": "2026-12-19T02:04:28.833031",
+    "selected_experiment": "EXP03",
+    "selected_dataset": "dataset_v1_1",
+    "evaluation_dataset": "dataset/test",
+    "evaluation_dataset_identity_verified": true,
+    "evaluation_split": "test",
+    "test_images": 45,
+    "test_distribution": {
+        "standing": 15,
+        "sitting": 15,
+        "moving": 15
+    },
+    "evaluation_module": "src.evaluate",
+    "original_evaluation_module_used": true,
+    "model_parameters": 26659,
+    "checkpoint": "checkpoints/har_cnn_exp03_best.keras",
+    "checkpoint_sha256": "1bbe29bc2962adbc1fd665b361ec5b8ac9e947f2fa810aa93079e32d30a4e558",
+    "final_configuration_sha256": "eb6f40a14fb7bde392c0ff68b79f50935eb4edca8338abda00bfe97ab46f0be6",
+    "evaluation_command": [
+        "C:\\Users\\Dell\\Downloads\\CNN_HAR-main\\CNN_HAR-main\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-u",
+        "-m",
+        "src.evaluate",
+        "--checkpoint",
+        "C:\\Users\\Dell\\Downloads\\CNN_HAR-main\\CNN_HAR-main\\checkpoints\\har_cnn_exp03_best.keras",
+        "--batch-size",
+        "32"
+    ],
+    "evaluation_returncode": 0,
+    "evaluation_seconds": 10.54453640000429,
+    "evaluation_output": "results/final_test_evaluation/final_test_output.txt",
+    "evaluation_output_sha256": "47e776a7f91ceae016eb0aaf177b968a958f2af7a8485c18deb61e7f7bb02821",
+    "test_augmentation": false,
+    "model_training_performed": false,
+    "test_evaluation_performed": true,
+    "datasets_unchanged": true,
+    "source_code_unchanged": true,
+    "checkpoints_unchanged": true,
+    "previous_experiments_unchanged": true,
+    "final_configuration_unchanged": true,
+    "metrics_extraction_status": "PENDING",
+    "original_person2_reference": {
+        "correct_predictions": 26,
+        "total_images": 45,
+        "accuracy": 0.5777777777777777,
+        "independently_verified": false
+    },
+    "limitations": [
+        "Test dataset previously evaluated by Person 2.",
+        "Original Person 2 checkpoint unavailable for independent comparison.",
+        "Test contains only 45 images.",
+        "Independent subject identity not fully verified.",
+        "Metrics must be checked from the original evaluation output."
+    ],
+    "final_status": "PASS"
+}

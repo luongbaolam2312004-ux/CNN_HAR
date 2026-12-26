@@ -1,0 +1,114 @@
+{
+    "experiment": "EXP04",
+    "dataset": "V1.2",
+    "revision": "historical_conflict_correction",
+    "created_at": "2026-12-19T01:27:20.859292",
+    "replacement_images_checked": 11,
+    "corrected_images_checked": 5,
+    "retained_images_checked": 6,
+    "baseline_images_checked": 450,
+    "v1_1_images_checked": 450,
+    "historical_training_records": 360,
+    "historical_candidate_records": 461,
+    "quarantine_records": 1,
+    "reserve_records": 1,
+    "conflict_count": 0,
+    "conflicts": [],
+    "unverifiable_hash_records": [],
+    "verified_replacements": [
+        {
+            "replacement_id": "standing_01",
+            "label": "standing",
+            "source_file": "batch8_sitting_02617.jpg",
+            "dataset_file": "exp04_standing_01_ab228887408e.jpg",
+            "sha256": "ab228887408e2dbab31e226a47f7c90f547197608a563a7f5992a5a85c169b8d",
+            "conflicts": []
+        },
+        {
+            "replacement_id": "standing_02",
+            "label": "standing",
+            "source_file": "000000323355.jpg",
+            "dataset_file": "exp04_standing_02_3f3cf2287d73.jpg",
+            "sha256": "3f3cf2287d73bc198fb7c1503cf2ccac77b33d772ff89318b8b83546add5924b",
+            "conflicts": []
+        },
+        {
+            "replacement_id": "standing_03",
+            "label": "standing",
+            "source_file": "000000563281.jpg",
+            "dataset_file": "exp04_standing_03_d8d424750ed2.jpg",
+            "sha256": "d8d424750ed225b82f8cb349aaefc8e3f7156ca2ead51c1518245d05c63d2da2",
+            "conflicts": []
+        },
+        {
+            "replacement_id": "sitting_01",
+            "label": "sitting",
+            "source_file": "batch8_sitting_02755.jpg",
+            "dataset_file": "exp04_sitting_01_2500f2090a97.jpg",
+            "sha256": "2500f2090a97d42dca915521a005db7831b636f096889f438654d9c40f2ee8ed",
+            "conflicts": []
+        },
+        {
+            "replacement_id": "sitting_02",
+            "label": "sitting",
+            "source_file": "batch8_sitting_02064.jpg",
+            "dataset_file": "exp04_sitting_02_ce66ef53c55f.jpg",
+            "sha256": "ce66ef53c55ff7b94a9743ee18e2732c150458d37c924f8b1818518d690e6ad1",
+            "conflicts": []
+        },
+        {
+            "replacement_id": "sitting_03",
+            "label": "sitting",
+            "source_file": "000000341921.jpg",
+            "dataset_file": "exp04_sitting_03_40ec6e7a9b26.jpg",
+            "sha256": "40ec6e7a9b261979db6c8294b0cd9c0228541ed6647d3aaf129a6e6915bfe267",
+            "conflicts": []
+        },
+        {
+            "replacement_id": "moving_01",
+            "label": "moving",
+            "source_file": "000000424521.jpg",
+            "dataset_file": "exp04_moving_01_59698409d2ac.jpg",
+            "sha256": "59698409d2ac126fda0608db366f5e081c80a8b87a8b52a379d4a7852e584322",
+            "conflicts": []
+        },
+        {
+            "replacement_id": "moving_02",
+            "label": "moving",
+            "source_file": "000000152686.jpg",
+            "dataset_file": "exp04_moving_02_0a732c08d066.jpg",
+            "sha256": "0a732c08d066aad4395efecfe4c84ba6573b15330bac62c1b26ff0c3ca9db6df",
+            "conflicts": []
+        },
+        {
+            "replacement_id": "moving_03",
+            "label": "moving",
+            "source_file": "000000400044.jpg",
+            "dataset_file": "exp04_moving_03_1ce72fe605a2.jpg",
+            "sha256": "1ce72fe605a2e1fa219fa4307d59c77841d21bbb8c5048e406e398c4339cc573",
+            "conflicts": []
+        },
+        {
+            "replacement_id": "moving_04",
+            "label": "moving",
+            "source_file": "000000378673.jpg",
+            "dataset_file": "exp04_moving_04_b60aacd0c06a.jpg",
+            "sha256": "b60aacd0c06a9e7ac60aec1b504f04d92a2e31f654ffd774e9846890026e03a6",
+            "conflicts": []
+        },
+        {
+            "replacement_id": "moving_05",
+            "label": "moving",
+            "source_file": "000000126137.jpg",
+            "dataset_file": "exp04_moving_05_dc85b8f4b20d.jpg",
+            "sha256": "dc85b8f4b20db9a7c5e66335202f9f2b303109e62af82536862ba0b4ce98d065",
+            "conflicts": []
+        }
+    ],
+    "dataset_unchanged": true,
+    "source_code_unchanged": true,
+    "checkpoints_unchanged": true,
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS"
+}

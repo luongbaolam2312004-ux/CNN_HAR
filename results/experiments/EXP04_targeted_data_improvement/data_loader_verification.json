@@ -1,0 +1,84 @@
+{
+    "experiment": "EXP04",
+    "dataset": "V1.2",
+    "seed": 42,
+    "batch_size": 32,
+    "class_mapping": {
+        "standing": 0,
+        "sitting": 1,
+        "moving": 2
+    },
+    "train": {
+        "images": 360,
+        "batches": 12,
+        "class_distribution": {
+            "standing": 120,
+            "sitting": 120,
+            "moving": 120
+        },
+        "image_shape": [
+            224,
+            224,
+            3
+        ],
+        "image_dtype": "float32",
+        "label_dtype": "int32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "status": "PASS"
+    },
+    "validation": {
+        "images": 45,
+        "batches": 2,
+        "class_distribution": {
+            "standing": 15,
+            "sitting": 15,
+            "moving": 15
+        },
+        "image_shape": [
+            224,
+            224,
+            3
+        ],
+        "image_dtype": "float32",
+        "label_dtype": "int32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "status": "PASS"
+    },
+    "augmented_train": {
+        "images": 360,
+        "batches": 12,
+        "class_distribution": {
+            "standing": 120,
+            "sitting": 120,
+            "moving": 120
+        },
+        "image_shape": [
+            224,
+            224,
+            3
+        ],
+        "image_dtype": "float32",
+        "label_dtype": "int32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "status": "PASS"
+    },
+    "augmentation": {
+        "enabled_for_train": true,
+        "enabled_for_validation": false,
+        "label_preservation": "PASS",
+        "random_variants": "PASS",
+        "original_to_augmented_difference": 0.15640383958816528,
+        "variant_difference": 0.17942968010902405
+    },
+    "validation_identity": "PASS",
+    "validation_repeatability": "PASS",
+    "dataset_unchanged": true,
+    "source_code_unchanged": true,
+    "checkpoints_unchanged": true,
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS"
+}

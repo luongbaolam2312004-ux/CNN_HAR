@@ -1,0 +1,21 @@
+{
+    "experiment": "EXP04",
+    "purpose": "Historical conflict correction",
+    "original_candidates": 1001,
+    "excluded_candidates": 263,
+    "exclusion_breakdown": {
+        "PROTECTED_DATASET": 121,
+        "ALREADY_REVIEWED_EXP04": 142
+    },
+    "eligible_candidates": 738,
+    "historical_conflicts": 5,
+    "valid_selected_images": 6,
+    "required_replacements": {
+        "standing": 2,
+        "sitting": 1,
+        "moving": 2
+    },
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS"
+}

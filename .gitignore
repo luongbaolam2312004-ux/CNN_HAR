@@ -1,0 +1,45 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.bak
+*.tmp
+.ipynb_checkpoints/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Backup and intermediate datasets
+backup_dataset/
+dataset_candidates/
+dataset_raw/
+dataset_v1_1_workspace/
+
+# Handover archives
+HAR_CNN_HANDOVER.zip
+HAR_CNN_HANDOVER/
+HAR_CNN_HANDOVER_FINAL/
+HAR_CNN_HANDOVER_FINAL.zip
+HAR_CNN_EXTRA_SCRIPTS_BACKUP/
+
+# Model weights
+*.pth
+*.pt
+*.h5
+*.keras
+
+# Preserve project checkpoints and YOLO weights
+!/checkpoints/*.keras
+!/yolov8n.pt

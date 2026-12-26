@@ -1,0 +1,79 @@
+{
+    "experiment": "EXP04",
+    "dataset_version": "V1.2",
+    "created_at": "2026-12-19T01:13:08.641447",
+    "dataset": {
+        "total_images": 450,
+        "train": 360,
+        "validation": 45,
+        "test": 45,
+        "classes": [
+            "standing",
+            "sitting",
+            "moving"
+        ],
+        "distribution": {
+            "train": {
+                "standing": 120,
+                "sitting": 120,
+                "moving": 120
+            },
+            "val": {
+                "standing": 15,
+                "sitting": 15,
+                "moving": 15
+            },
+            "test": {
+                "standing": 15,
+                "sitting": 15,
+                "moving": 15
+            }
+        },
+        "retained_train_images": 349,
+        "new_train_images": 11
+    },
+    "quality_checks": {
+        "dataset_structure": "PASS",
+        "class_balance": "PASS",
+        "image_readability": "PASS",
+        "metadata_integrity": "PASS",
+        "sha256_uniqueness": "PASS",
+        "replacement_verification": "PASS",
+        "validation_identity": "PASS",
+        "test_identity": "PASS",
+        "phash_screening": "PASS",
+        "resnet50_screening": "COMPLETE",
+        "manual_near_duplicate_review": "PASS"
+    },
+    "near_duplicate_screening": {
+        "phash_threshold": 8,
+        "phash_suspicious_pairs": 0,
+        "minimum_hamming_distance": 12,
+        "resnet50_threshold": 0.85,
+        "resnet50_suspicious_pairs": 13,
+        "maximum_cosine_similarity": 0.9022468328475952,
+        "manual_reviewed_pairs": 13,
+        "independent_by_visual_review": 13,
+        "unresolved_flagged_pairs": 0,
+        "flagged_pairs_involving_new_images": 0
+    },
+    "limitations": [
+        "Similarity thresholds are heuristic.",
+        "Visual review cannot establish subject identity.",
+        "Subject-level independence is not fully verified.",
+        "Source provenance and licensing are not fully verified.",
+        "Validation has been used for experiment selection.",
+        "No guarantee of complete absence of data leakage."
+    ],
+    "integrity": {
+        "baseline_unchanged_during_qa": true,
+        "dataset_v1_1_unchanged_during_qa": true,
+        "dataset_v1_2_unchanged_during_qa": true,
+        "source_code_unchanged_during_qa": true,
+        "checkpoints_unchanged_during_qa": true
+    },
+    "data_loader_verification": "PENDING",
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS_WITH_LIMITATIONS"
+}

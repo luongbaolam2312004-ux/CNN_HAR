@@ -1,0 +1,139 @@
+{
+    "experiment": "EXP05",
+    "dataset": "V1.1",
+    "created_at": "2026-12-19T02:00:39.740442",
+    "evaluation_split": "val",
+    "validation_images": 45,
+    "class_mapping": {
+        "standing": 0,
+        "sitting": 1,
+        "moving": 2
+    },
+    "exp03_checkpoint_sha256": "1bbe29bc2962adbc1fd665b361ec5b8ac9e947f2fa810aa93079e32d30a4e558",
+    "exp05_checkpoint_sha256": "366868c03cbbe8ef61816db82442bca05838591fd772c9a09f5c95caf0263a43",
+    "exp03": {
+        "accuracy": 0.5777777777777777,
+        "macro_f1": 0.5802469135802469,
+        "recall_moving": 0.5333333333333333,
+        "precision_sitting": 0.6666666666666666,
+        "moving_to_sitting": 2,
+        "correct_predictions": 26,
+        "incorrect_predictions": 19,
+        "confusion_matrix": [
+            [
+                10,
+                2,
+                3
+            ],
+            [
+                6,
+                8,
+                1
+            ],
+            [
+                5,
+                2,
+                8
+            ]
+        ],
+        "per_class_metrics": {
+            "standing": {
+                "precision": 0.47619047619047616,
+                "recall": 0.6666666666666666,
+                "f1": 0.5555555555555556,
+                "support": 15,
+                "predicted_count": 21,
+                "true_positive": 10
+            },
+            "sitting": {
+                "precision": 0.6666666666666666,
+                "recall": 0.5333333333333333,
+                "f1": 0.5925925925925926,
+                "support": 15,
+                "predicted_count": 12,
+                "true_positive": 8
+            },
+            "moving": {
+                "precision": 0.6666666666666666,
+                "recall": 0.5333333333333333,
+                "f1": 0.5925925925925926,
+                "support": 15,
+                "predicted_count": 12,
+                "true_positive": 8
+            }
+        }
+    },
+    "exp05": {
+        "accuracy": 0.5333333333333333,
+        "macro_f1": 0.5348237968927624,
+        "recall_moving": 0.4666666666666667,
+        "precision_sitting": 0.5714285714285714,
+        "moving_to_sitting": 3,
+        "correct_predictions": 24,
+        "incorrect_predictions": 21,
+        "confusion_matrix": [
+            [
+                9,
+                3,
+                3
+            ],
+            [
+                6,
+                8,
+                1
+            ],
+            [
+                5,
+                3,
+                7
+            ]
+        ],
+        "per_class_metrics": {
+            "standing": {
+                "precision": 0.45,
+                "recall": 0.6,
+                "f1": 0.5142857142857143,
+                "support": 15,
+                "predicted_count": 20,
+                "true_positive": 9
+            },
+            "sitting": {
+                "precision": 0.5714285714285714,
+                "recall": 0.5333333333333333,
+                "f1": 0.5517241379310344,
+                "support": 15,
+                "predicted_count": 14,
+                "true_positive": 8
+            },
+            "moving": {
+                "precision": 0.6363636363636364,
+                "recall": 0.4666666666666667,
+                "f1": 0.5384615384615385,
+                "support": 15,
+                "predicted_count": 11,
+                "true_positive": 7
+            }
+        }
+    },
+    "prediction_changes": {
+        "fixed": 0,
+        "regressed": 2,
+        "still_wrong": 19,
+        "still_correct": 24
+    },
+    "metric_changes": {
+        "accuracy": -0.0444444444444444,
+        "macro_f1": -0.045423116687484555,
+        "recall_moving": -0.06666666666666665,
+        "precision_sitting": -0.09523809523809523,
+        "moving_to_sitting": 1
+    },
+    "dataset_unchanged": true,
+    "source_code_unchanged": true,
+    "checkpoints_unchanged": true,
+    "previous_experiments_unchanged": true,
+    "validation_augmentation": false,
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS"
+}

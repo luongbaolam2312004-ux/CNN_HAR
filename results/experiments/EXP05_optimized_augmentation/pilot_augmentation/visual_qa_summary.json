@@ -1,0 +1,39 @@
+{
+    "experiment": "EXP05",
+    "created_at": "2026-12-19T01:54:44.845309",
+    "review_method": "Manual visual inspection of three contact sheets",
+    "original_images": 15,
+    "reviewed_variants": 60,
+    "pass": 46,
+    "limited": 14,
+    "fail": 0,
+    "per_class": {
+        "standing": {
+            "pass": 18,
+            "limited": 2,
+            "fail": 0
+        },
+        "sitting": {
+            "pass": 16,
+            "limited": 4,
+            "fail": 0
+        },
+        "moving": {
+            "pass": 12,
+            "limited": 8,
+            "fail": 0
+        }
+    },
+    "inherited_limitations": 12,
+    "augmentation_related_limitations": 2,
+    "reviewer": "ChatGPT visual review",
+    "limitations": [
+        "Only 60 sampled variants reviewed.",
+        "Visual decisions are subjective.",
+        "Static images cannot establish actual motion.",
+        "No demonstrated accuracy improvement yet."
+    ],
+    "original_review_manifest_preserved": true,
+    "completed_review_sha256": "61609b031a0b4c6aafb526bb4faceb33614701cde16602f7dbce4621be2f5da6",
+    "final_status": "PASS_WITH_LIMITATIONS"
+}

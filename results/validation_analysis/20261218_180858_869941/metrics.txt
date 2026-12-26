@@ -1,0 +1,9 @@
+Checkpoint SHA-256: E44D75C6FFB9AB5EFEB4CBD0E3E506D1D80885A564D590992C7D4B45103FE219
+Split: validation
+Accuracy: 0.511111
+Macro F1: 0.503738
+Precision Sitting: 0.454545
+Recall Moving: 0.333333
+Correct: 23
+Incorrect: 22
+Moving to Sitting: 6

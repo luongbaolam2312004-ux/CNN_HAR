@@ -1,0 +1,94 @@
+{
+    "experiment": "EXP05",
+    "created_at": "2026-12-19T01:51:41.475548",
+    "dataset": "V1.1",
+    "split": "train",
+    "seed": 42,
+    "selection_method": "EXP03 matched samples",
+    "original_images": 15,
+    "samples_per_class": 5,
+    "variants_per_image": 4,
+    "generated_variants": 60,
+    "contact_sheets": 3,
+    "manifest_rows": 60,
+    "selected_images": {
+        "standing": [
+            {
+                "file_name": "polar_p1_00537.jpg",
+                "sha256": "1e79269b763992662055b7c13ff79c7dd87b75342973536407c6f627d9683df8"
+            },
+            {
+                "file_name": "000000124442.jpg",
+                "sha256": "1988d3d1bfbfb721cdc8788b0f76e23d8948c4bdd7e48a15b833c64bd1e4301c"
+            },
+            {
+                "file_name": "000000022705.jpg",
+                "sha256": "01627a2e4b79593b0debcffcdcf9b6c795d0d9e71aa2a3e9e22a9db05a70bc85"
+            },
+            {
+                "file_name": "polar_p1_00915.jpg",
+                "sha256": "bf77cfdd660989f7d33e5fd3a100cec9fe0be163f9bd81ca87fe9734800c2f38"
+            },
+            {
+                "file_name": "000000281929.jpg",
+                "sha256": "b300f819b43b6f41bda197dde44a7a715b77623398a60030fca7fc2231451b9f"
+            }
+        ],
+        "sitting": [
+            {
+                "file_name": "000000265777.jpg",
+                "sha256": "ab4c9b0ea8b46ee4718d2469cfc6d77e2d2226b0edf902390e9f0076b4044498"
+            },
+            {
+                "file_name": "000000243148.jpg",
+                "sha256": "ed67c563c6203932c7d9c024b950b1347f79700324a2a187452f5cad62cff7e0"
+            },
+            {
+                "file_name": "000000122046.jpg",
+                "sha256": "4bd45688ba9e814bcb787e71c389f971aa4b99ad2ff621361054d880ce4a7947"
+            },
+            {
+                "file_name": "batch7_sitting_00919.jpg",
+                "sha256": "54fb7972d867deece8ac644c00501fa287688e022ef489a9ba4e874555f4d640"
+            },
+            {
+                "file_name": "000000102820.jpg",
+                "sha256": "06e71d6ff0e636e73040f3013eab8b57528d09a5829eb2fddd6607655021ef76"
+            }
+        ],
+        "moving": [
+            {
+                "file_name": "000000393056.jpg",
+                "sha256": "33051682e3da464d8d6b754321a18eb34ea1db742d52f775e281b399df5827f0"
+            },
+            {
+                "file_name": "000000427077.jpg",
+                "sha256": "87ceae40482a8f050900f5a4181eecfe5de2c8e20531c831938d2b9fe1aadb50"
+            },
+            {
+                "file_name": "000000569972.jpg",
+                "sha256": "b96e14c3c9c9e437b77b87306aa8b67f7ffbba620c12143c22bf5b2d28adae85"
+            },
+            {
+                "file_name": "000000295138.jpg",
+                "sha256": "0ba71a4a90851b0c621e22b3f5e8b5b11e46965802a412a27adce28964085e40"
+            },
+            {
+                "file_name": "000000027972.jpg",
+                "sha256": "aeb3671152fdb0f319a96bdcf659751a925e52d5ab867e7c412273f7bfe73845"
+            }
+        ]
+    },
+    "module_sha256": "629041ef0a3c887a19cb6516ae193fa11ee5de8f007aba61287165d677bc099b",
+    "mean_absolute_difference": 0.12640759088099002,
+    "datasets_unchanged": true,
+    "existing_source_files_unchanged": true,
+    "optimized_module_unchanged": true,
+    "previous_checkpoints_unchanged": true,
+    "previous_experiments_unchanged": true,
+    "visual_review_performed": false,
+    "validation_augmentation_performed": false,
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS"
+}

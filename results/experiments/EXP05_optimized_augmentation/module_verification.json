@@ -1,0 +1,93 @@
+{
+    "experiment": "EXP05",
+    "module": "src/data/augmentation_optimized.py",
+    "module_sha256": "629041ef0a3c887a19cb6516ae193fa11ee5de8f007aba61287165d677bc099b",
+    "preflight_verified": true,
+    "layer_configuration_comparison": [
+        {
+            "layer": "RandomFlip",
+            "differences": {}
+        },
+        {
+            "layer": "RandomRotation",
+            "differences": {
+                "factor": {
+                    "EXP03": [
+                        -0.025,
+                        0.025
+                    ],
+                    "EXP05": [
+                        -0.0125,
+                        0.0125
+                    ]
+                }
+            }
+        },
+        {
+            "layer": "RandomTranslation",
+            "differences": {
+                "height_factor": {
+                    "EXP03": 0.05,
+                    "EXP05": 0.02
+                },
+                "width_factor": {
+                    "EXP03": 0.05,
+                    "EXP05": 0.02
+                }
+            }
+        },
+        {
+            "layer": "RandomZoom",
+            "differences": {
+                "height_factor": {
+                    "EXP03": 0.05,
+                    "EXP05": 0.02
+                },
+                "width_factor": {
+                    "EXP03": 0.05,
+                    "EXP05": 0.02
+                }
+            }
+        },
+        {
+            "layer": "RandomContrast",
+            "differences": {}
+        },
+        {
+            "layer": "RandomBrightness",
+            "differences": {}
+        }
+    ],
+    "only_planned_parameter_changes": true,
+    "synthetic_test": {
+        "output_shape": [
+            3,
+            224,
+            224,
+            3
+        ],
+        "output_dtype": "float32",
+        "labels": [
+            0,
+            1,
+            2
+        ],
+        "pixel_min": 0.0,
+        "pixel_max": 0.9413101077079773,
+        "mean_absolute_difference": 0.27241116762161255,
+        "random_variant_difference": 0.15094026923179626,
+        "label_preservation": true,
+        "final_status": "PASS"
+    },
+    "datasets_unchanged": true,
+    "existing_source_files_unchanged": true,
+    "new_source_files": [
+        "src/data/augmentation_optimized.py"
+    ],
+    "previous_checkpoints_unchanged": true,
+    "previous_experiments_unchanged": true,
+    "real_image_visual_review_performed": false,
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS"
+}

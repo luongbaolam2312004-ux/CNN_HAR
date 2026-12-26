@@ -1,0 +1,3 @@
+﻿file_name,image_path,true_class,predicted_class,correct,confidence,probability_standing,probability_sitting,probability_moving
+000000020992.jpg,C:\Users\Dell\Downloads\CNN_HAR-main\CNN_HAR-main\dataset_v1_1\val\moving\000000020992.jpg,moving,sitting,False,0.4315263330936432,0.2895442843437195,0.4315263330936432,0.2789294123649597
+000000476119.jpg,C:\Users\Dell\Downloads\CNN_HAR-main\CNN_HAR-main\dataset_v1_1\val\moving\000000476119.jpg,moving,sitting,False,0.46646416187286377,0.1373080164194107,0.46646416187286377,0.39622780680656433

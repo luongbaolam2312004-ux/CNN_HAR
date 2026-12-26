@@ -1,0 +1,130 @@
+{
+    "experiment": "EXP04",
+    "dataset": "V1.2 corrected",
+    "created_at": "2026-12-19T01:37:16.060924",
+    "evaluation_split": "val",
+    "validation_images": 45,
+    "exp03": {
+        "accuracy": 0.5777777777777777,
+        "macro_f1": 0.5802469135802469,
+        "recall_moving": 0.5333333333333333,
+        "precision_sitting": 0.6666666666666666,
+        "moving_to_sitting": 2,
+        "correct_predictions": 26,
+        "incorrect_predictions": 19,
+        "confusion_matrix": [
+            [
+                10,
+                2,
+                3
+            ],
+            [
+                6,
+                8,
+                1
+            ],
+            [
+                5,
+                2,
+                8
+            ]
+        ],
+        "per_class_metrics": {
+            "standing": {
+                "precision": 0.47619047619047616,
+                "recall": 0.6666666666666666,
+                "f1": 0.5555555555555556,
+                "support": 15,
+                "predicted_count": 21,
+                "true_positive": 10
+            },
+            "sitting": {
+                "precision": 0.6666666666666666,
+                "recall": 0.5333333333333333,
+                "f1": 0.5925925925925926,
+                "support": 15,
+                "predicted_count": 12,
+                "true_positive": 8
+            },
+            "moving": {
+                "precision": 0.6666666666666666,
+                "recall": 0.5333333333333333,
+                "f1": 0.5925925925925926,
+                "support": 15,
+                "predicted_count": 12,
+                "true_positive": 8
+            }
+        }
+    },
+    "exp04": {
+        "accuracy": 0.5111111111111111,
+        "macro_f1": 0.506403990274958,
+        "recall_moving": 0.4,
+        "precision_sitting": 0.5555555555555556,
+        "moving_to_sitting": 4,
+        "correct_predictions": 23,
+        "incorrect_predictions": 22,
+        "confusion_matrix": [
+            [
+                7,
+                4,
+                4
+            ],
+            [
+                4,
+                10,
+                1
+            ],
+            [
+                5,
+                4,
+                6
+            ]
+        ],
+        "per_class_metrics": {
+            "standing": {
+                "precision": 0.4375,
+                "recall": 0.4666666666666667,
+                "f1": 0.45161290322580644,
+                "support": 15,
+                "predicted_count": 16,
+                "true_positive": 7
+            },
+            "sitting": {
+                "precision": 0.5555555555555556,
+                "recall": 0.6666666666666666,
+                "f1": 0.606060606060606,
+                "support": 15,
+                "predicted_count": 18,
+                "true_positive": 10
+            },
+            "moving": {
+                "precision": 0.5454545454545454,
+                "recall": 0.4,
+                "f1": 0.4615384615384615,
+                "support": 15,
+                "predicted_count": 11,
+                "true_positive": 6
+            }
+        }
+    },
+    "prediction_changes": {
+        "fixed": 2,
+        "regressed": 5,
+        "still_wrong": 17,
+        "still_correct": 21
+    },
+    "metric_changes": {
+        "accuracy": -0.06666666666666665,
+        "macro_f1": -0.07384292330528897,
+        "recall_moving": -0.1333333333333333,
+        "precision_sitting": -0.11111111111111105,
+        "moving_to_sitting": 2
+    },
+    "dataset_unchanged": true,
+    "source_code_unchanged": true,
+    "checkpoints_unchanged": true,
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS"
+}

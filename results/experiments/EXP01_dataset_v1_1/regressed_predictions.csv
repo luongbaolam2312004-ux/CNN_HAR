@@ -1,0 +1,4 @@
+﻿file_name,image_path,true_class,predicted_class,correct,confidence,probability_standing,probability_sitting,probability_moving
+000000199310.jpg,C:\Users\Dell\Downloads\CNN_HAR-main\CNN_HAR-main\dataset_v1_1\val\standing\000000199310.jpg,standing,moving,False,0.375691682100296,0.3680378794670105,0.25627046823501587,0.375691682100296
+000000240023.jpg,C:\Users\Dell\Downloads\CNN_HAR-main\CNN_HAR-main\dataset_v1_1\val\standing\000000240023.jpg,standing,moving,False,0.41863638162612915,0.398563027381897,0.18280063569545746,0.41863638162612915
+batch8_sitting_01534.jpg,C:\Users\Dell\Downloads\CNN_HAR-main\CNN_HAR-main\dataset_v1_1\val\sitting\batch8_sitting_01534.jpg,sitting,standing,False,0.4469868242740631,0.4469868242740631,0.39512068033218384,0.15789249539375305

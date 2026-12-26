@@ -1,0 +1,12 @@
+﻿label,source_group,count,percentage_in_class
+moving,baseline_unspecified,83,69.1667
+moving,batch9_standing,8,6.6667
+moving,dataset_candidates,28,23.3333
+moving,polar_standing,1,0.8333
+sitting,baseline_unspecified,110,91.6667
+sitting,batch7_sitting,8,6.6667
+sitting,dataset_candidates,2,1.6667
+standing,baseline_unspecified,52,43.3333
+standing,batch9_standing,1,0.8333
+standing,dataset_candidates,11,9.1667
+standing,polar_standing,56,46.6667

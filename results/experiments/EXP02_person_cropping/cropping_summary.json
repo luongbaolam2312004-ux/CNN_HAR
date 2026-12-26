@@ -1,0 +1,32 @@
+{
+    "experiment": "EXP02_person_cropping",
+    "source_dataset": "C:\\Users\\Dell\\Downloads\\CNN_HAR-main\\CNN_HAR-main\\dataset_v1_1",
+    "output_dataset": "C:\\Users\\Dell\\Downloads\\CNN_HAR-main\\CNN_HAR-main\\dataset_v1_1_cropped",
+    "detector": "YOLOv8n",
+    "weights_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+    "confidence": 0.25,
+    "iou": 0.45,
+    "detection_size": 640,
+    "padding": 0.2,
+    "minimum_area_ratio": 0.15,
+    "minimum_short_side": 112,
+    "training_images": 360,
+    "validation_images": 45,
+    "total_images": 405,
+    "cropped_images": 285,
+    "kept_images": 120,
+    "status_counts": {
+        "KEEP_SMALL_CROP": 43,
+        "CROPPED": 285,
+        "KEEP_MULTIPLE_PERSONS": 76,
+        "KEEP_NO_PERSON": 1
+    },
+    "processing_seconds": 49.06779760000063,
+    "source_dataset_unchanged": true,
+    "baseline_unchanged": true,
+    "source_code_unchanged_during_build": true,
+    "checkpoints_unchanged": true,
+    "test_images_cropped": 0,
+    "har_test_evaluation_performed": false,
+    "model_training_performed": false
+}

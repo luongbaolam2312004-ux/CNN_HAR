@@ -1,0 +1,94 @@
+{
+    "experiment": "EXP04",
+    "dataset": "V1.2 corrected",
+    "created_at": "2026-12-19T01:34:10.069178",
+    "batch_size": 32,
+    "seed": 42,
+    "class_mapping": {
+        "standing": 0,
+        "sitting": 1,
+        "moving": 2
+    },
+    "training": {
+        "images": 360,
+        "batches": 12,
+        "class_counts": {
+            "standing": 120,
+            "sitting": 120,
+            "moving": 120
+        },
+        "image_shape": [
+            224,
+            224,
+            3
+        ],
+        "image_dtype": "float32",
+        "label_dtype": "int32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "finite_values": true,
+        "status": "PASS"
+    },
+    "validation": {
+        "images": 45,
+        "batches": 2,
+        "class_counts": {
+            "standing": 15,
+            "sitting": 15,
+            "moving": 15
+        },
+        "image_shape": [
+            224,
+            224,
+            3
+        ],
+        "image_dtype": "float32",
+        "label_dtype": "int32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "finite_values": true,
+        "status": "PASS"
+    },
+    "augmented_training": {
+        "images": 360,
+        "batches": 12,
+        "class_counts": {
+            "standing": 120,
+            "sitting": 120,
+            "moving": 120
+        },
+        "image_shape": [
+            224,
+            224,
+            3
+        ],
+        "image_dtype": "float32",
+        "label_dtype": "int32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0,
+        "finite_values": true,
+        "status": "PASS"
+    },
+    "augmentation_layers": [
+        "RandomFlip",
+        "RandomRotation",
+        "RandomTranslation",
+        "RandomZoom",
+        "RandomContrast",
+        "RandomBrightness"
+    ],
+    "augmentation_label_preservation": "PASS",
+    "augmentation_random_variants": "PASS",
+    "original_to_augmented_difference": 0.16503669321537018,
+    "augmented_variant_difference": 0.18399962782859802,
+    "validation_repeatability": "PASS",
+    "validation_baseline_identity": "PASS",
+    "training_augmentation": true,
+    "validation_augmentation": false,
+    "dataset_unchanged": true,
+    "source_code_unchanged": true,
+    "checkpoints_unchanged": true,
+    "model_training_performed": false,
+    "test_evaluation_performed": false,
+    "final_status": "PASS"
+}

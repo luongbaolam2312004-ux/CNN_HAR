@@ -1,0 +1,4 @@
+true/predicted,standing,sitting,moving
+standing,3,0,12
+sitting,2,2,11
+moving,1,0,14

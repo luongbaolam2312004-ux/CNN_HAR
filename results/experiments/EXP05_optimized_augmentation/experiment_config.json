@@ -1,0 +1,52 @@
+{
+    "experiment": "EXP05",
+    "experiment_name": "Optimized Data Augmentation",
+    "dataset": "V1.1",
+    "training_images": 360,
+    "validation_images": 45,
+    "test_images": 45,
+    "image_shape": [
+        224,
+        224,
+        3
+    ],
+    "classes": [
+        "standing",
+        "sitting",
+        "moving"
+    ],
+    "class_mapping": {
+        "standing": 0,
+        "sitting": 1,
+        "moving": 2
+    },
+    "model_parameters": 26659,
+    "seed": 42,
+    "epochs": 5,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "checkpoint_monitor": "val_loss",
+    "checkpoint_mode": "min",
+    "training_from_scratch": true,
+    "training_augmentation": true,
+    "validation_augmentation": false,
+    "person_cropping": false,
+    "augmentation": {
+        "horizontal_flip": true,
+        "rotation_factor": 0.0125,
+        "rotation_degrees": 4.5,
+        "translation_factor": 0.02,
+        "zoom_factor": 0.02,
+        "contrast_factor": 0.1,
+        "brightness_factor": 0.1
+    },
+    "reference_exp03": {
+        "accuracy": 0.5777777777777777,
+        "macro_f1": 0.5802469135802469,
+        "recall_moving": 0.5333333333333333,
+        "precision_sitting": 0.6666666666666666,
+        "moving_to_sitting": 2
+    },
+    "status": "PLANNED"
+}

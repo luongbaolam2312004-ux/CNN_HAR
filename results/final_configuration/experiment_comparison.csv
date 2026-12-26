@@ -1,0 +1,7 @@
+﻿experiment,method,dataset,accuracy,macro_f1,recall_moving,precision_sitting,moving_to_sitting,correct_predictions,validation_images,model_parameters,selection_status,metric_source
+Baseline,Original Dataset,V1,0.5111111111111111,0.5037383424480198,0.3333333333333333,0.45454545454545453,6,23,45,26659,REFERENCE,Previously recorded confusion matrix
+EXP01,Data Cleaning and Replacement,V1.1,0.5333333333333333,0.5351793800069662,0.4666666666666667,0.6428571428571429,3,24,45,26659,NOT_SELECTED,Previously recorded confusion matrix
+EXP02,Person Cropping,V1.1 Cropped,0.4222222222222222,0.3531566472742944,0.9333333333333333,1.0,0,19,45,26659,NOT_SELECTED,Previously recorded confusion matrix
+EXP03,Data Augmentation,V1.1,0.5777777777777777,0.5802469135802469,0.5333333333333333,0.6666666666666666,2,26,45,26659,SELECTED,Verified EXP05 evaluation report
+EXP04,Targeted Data Improvement,V1.2,0.5111111111111111,0.506403990274958,0.4,0.5555555555555556,4,23,45,26659,NOT_SELECTED,Previously recorded confusion matrix
+EXP05,Optimized Data Augmentation,V1.1,0.5333333333333333,0.5348237968927624,0.4666666666666667,0.5714285714285714,3,24,45,26659,NOT_SELECTED,Verified EXP05 evaluation report
